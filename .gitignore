@@ -1,0 +1,10 @@
+node_modules/
+venv/
+backend/data/
+backend/target/
+dist/
+.DS_Store
+*.log
+.env
+.idea/
+*.iml
