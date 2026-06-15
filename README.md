@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Brand2Parent (B2P)
 
 A full-stack web application that helps retail investors discover the true corporate ownership behind products and brands they use every day.
@@ -135,3 +136,7 @@ B2P/
 ## Disclaimer
 
 This application is for **educational purposes only**. It does not provide financial advice. Always verify investment information independently before making decisions.
+=======
+# brand2parent
+Helps in ticker clarification and reduces confusion 
+>>>>>>> 63d35ff85a09c1689ad0ab7041fbc7c82c65e0c1
