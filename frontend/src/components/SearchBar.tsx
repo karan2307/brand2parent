@@ -11,7 +11,6 @@ import {
 import SearchIcon from '@mui/icons-material/Search';
 import { useQuery } from '@tanstack/react-query';
 import { search } from '@/api/discovery';
-import type { SearchResult } from '@/types';
 
 interface SearchBarProps {
   autoFocus?: boolean;
